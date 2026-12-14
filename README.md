@@ -32,6 +32,8 @@ Project Objective
 
 To make essential government information, agricultural guidance, education resources and public services more accessible to rural communities through AI and multilingual technology.
 
+https://gramai-ai-powered-rural-empowerment-platform.ai.studio
+
 Developer
 
 AJAY S
