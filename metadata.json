@@ -1,0 +1,6 @@
+{
+  "name": "GramAI – AI-Powered Rural Empowerment Platform",
+  "description": "Bilingual Tamil and English AI platform helping rural communities access verified agriculture guidance, Indian government schemes, education, employment, and local public services.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
